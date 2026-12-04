@@ -1,5 +1,9 @@
 # Portfolio Website
 
+## Overview
+
+Dark-themed single-page portfolio with animations, a Formspree contact form, and deployment on GitHub Pages.
+
 Modern, responsive portfolio built with HTML, Tailwind CSS, and vanilla JavaScript.
 
 ## ✨ Features
